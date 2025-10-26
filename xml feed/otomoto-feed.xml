@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<offers>
+  <offer>
+    <id>PL-OTM-001</id>
+    <title>BMW 320d 2019</title>
+    <price>74900</price>
+    <currency>PLN</currency>
+    <mileage>89000</mileage>
+    <year>2019</year>
+    <fuel>Diesel</fuel>
+    <transmission>Automatic</transmission>
+    <city>Warszawa</city>
+    <imageUrl>https://images.unsplash.com/photo-1503376780353-7e6692767b70</imageUrl>
+  </offer>
+  <offer>
+    <id>PL-OTM-002</id>
+    <title>Volkswagen Golf VII 1.6 TDI</title>
+    <price>56500</price>
+    <currency>PLN</currency>
+    <mileage>110000</mileage>
+    <year>2018</year>
+    <fuel>Diesel</fuel>
+    <transmission>Manual</transmission>
+    <city>Kraków</city>
+    <imageUrl>https://images.unsplash.com/photo-1511910849309-0e37e1d3991d</imageUrl>
+  </offer>
+</offers>

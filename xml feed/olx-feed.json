@@ -1,0 +1,28 @@
+{
+  "offers": [
+    {
+      "id": "OLX-001",
+      "title": "Audi A4 2.0 TDI 2018",
+      "price": 67900,
+      "currency": "PLN",
+      "mileage": 105000,
+      "year": 2018,
+      "fuel": "Diesel",
+      "transmission": "Manual",
+      "city": "Gdańsk",
+      "imageUrl": "https://images.unsplash.com/photo-1503736334956-4c8f8e92946d"
+    },
+    {
+      "id": "OLX-002",
+      "title": "Toyota Corolla Hybrid 2020",
+      "price": 89900,
+      "currency": "PLN",
+      "mileage": 54000,
+      "year": 2020,
+      "fuel": "Hybrid",
+      "transmission": "Automatic",
+      "city": "Poznań",
+      "imageUrl": "https://images.unsplash.com/photo-1552519507-da3b142c6e3d"
+    }
+  ]
+}

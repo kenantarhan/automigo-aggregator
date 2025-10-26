@@ -1,0 +1,43 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Vehicle {
+  id            Int       @id @default(autoincrement())
+  externalId    String?   @unique
+  source        String
+  title         String
+  price         Float
+  currency      String
+  mileage       Int?
+  year          Int?
+  fuel          String?
+  transmission  String?
+  location      String?
+  imageUrl      String?
+  createdAt     DateTime  @default(now())
+  updatedAt     DateTime  @updatedAt
+  active        Boolean   @default(true)
+}
+
+model ImportLog {
+  id         Int      @id @default(autoincrement())
+  source     String
+  importedAt DateTime @default(now())
+  success    Boolean
+  message    String?
+}
+
+model Source {
+  id        Int      @id @default(autoincrement())
+  name      String   @unique
+  feedUrl   String
+  type      String   // xml or json
+  enabled   Boolean  @default(true)
+  createdAt DateTime @default(now())
+}
